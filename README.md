@@ -12,6 +12,10 @@ Afet öncesi ve sonrası uydu görüntülerini karşılaştırıp hasarlı binal
 Türkiye ve çevresindeki depremlerin canlı haritası. AFAD ve EMSC verisini 6 saatte bir toplayıp 2026 başından beri süren açık bir arşivde saklıyor.<br>
 `Python` `JavaScript` `Leaflet` `GitHub Actions` · [Canlı site](https://ardammutlu.github.io/deprem-takip/)
 
+### [Algoritma Yarışı](https://github.com/ardammutlu/algoritma-yarisi)
+Sıralama ve yol bulma algoritmalarını aynı veride yan yana çalıştırıyor; her adım sözde koduyla birlikte ileri ve geri sarılabiliyor.<br>
+`JavaScript` `Canvas` · [Canlı site](https://ardammutlu.github.io/algoritma-yarisi/)
+
 ### [HakkımıAra](https://github.com/ardammutlu/HakkimiAra-web)
 Ayıplı ürün, kayıp kargo ya da haksız banka kesintisi gibi sorunlarda tüketici haklarını sade bir dille anlatıyor ve dilekçe hazırlıyor.<br>
 `JavaScript` `Cloudflare Workers` `Gemini` · [Canlı site](https://ardammutlu.github.io/HakkimiAra-web/)
