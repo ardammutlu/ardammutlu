@@ -16,6 +16,10 @@ Türkiye ve çevresindeki depremlerin canlı haritası. AFAD ve EMSC verisini 6 
 Sıralama ve yol bulma algoritmalarını aynı veride yan yana çalıştırıyor; her adım sözde koduyla birlikte ileri ve geri sarılabiliyor.<br>
 `JavaScript` `Canvas` · [Canlı site](https://ardammutlu.github.io/algoritma-yarisi/)
 
+### [Türkçe Araçları](https://github.com/ardammutlu/turkce-araclar)
+Python'un Türkçede yanlış yaptığı işler için kütüphane ve komut satırı aracı: `İstanbul'da` / `2023'te` gibi ek getirme, sayıyı yazıya çevirme, Türk alfabesine göre sıralama, TCKN ve IBAN doğrulama.<br>
+`Python` `CLI` `unittest`
+
 ### [HakkımıAra](https://github.com/ardammutlu/HakkimiAra-web)
 Ayıplı ürün, kayıp kargo ya da haksız banka kesintisi gibi sorunlarda tüketici haklarını sade bir dille anlatıyor ve dilekçe hazırlıyor.<br>
 `JavaScript` `Cloudflare Workers` `Gemini` · [Canlı site](https://ardammutlu.github.io/HakkimiAra-web/)
